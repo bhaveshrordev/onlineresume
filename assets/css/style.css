@@ -545,6 +545,15 @@ main {
   line-height: 1.7;
 }
 
+.seo-related { margin-top: 12px; }
+
+.seo-related a {
+  display: inline;
+  color: var(--orange-yellow-crayola);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .seo-cta {
   display: inline-block;
   margin-top: 16px;
@@ -2064,4 +2073,161 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .timeline-text { max-width: 700px; }
 
+}
+
+main.consulting-page {
+  max-width: 950px;
+  margin-inline: auto;
+  padding-inline: 12px;
+  display: block;
+  min-width: 0;
+}
+
+.consulting-page article.about {
+  width: 100%;
+  padding-top: clamp(20px, 4vw, 40px);
+  animation: none;
+}
+
+.consulting-page {
+  color: var(--white-2);
+}
+
+.consulting-page p {
+  color: var(--light-gray);
+  line-height: 1.65;
+}
+
+.consulting-page :is(a, summary):focus-visible {
+  outline: 2px solid var(--orange-yellow-crayola);
+  outline-offset: 4px;
+}
+
+.consulting-page :is(.consulting-back, .consulting-links a) {
+  display: inline-block;
+  color: var(--orange-yellow-crayola);
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+.consulting-page .consulting-back {
+  padding-block: 8px;
+  font-size: .875rem;
+}
+
+.consulting-hero {
+  display: grid;
+  align-items: center;
+  gap: 22px;
+  padding-block: clamp(16px, 4vw, 40px) 24px;
+}
+
+.consulting-page .consulting-intro h1 {
+  margin-bottom: 16px;
+  font-size: clamp(1.9rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  padding-bottom: 0;
+}
+
+.consulting-page .consulting-intro h1::after { display: none; }
+
+.consulting-intro > p { max-width: 49ch; }
+
+.consulting-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-top: 16px;
+}
+
+.consulting-page .consulting-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0;
+}
+
+.consulting-secondary {
+  border: 1px solid var(--light-gray-70);
+  border-radius: 8px;
+  padding: 8px 14px;
+  color: var(--white-2);
+  font-size: var(--fs-6);
+}
+
+.consulting-secondary:hover { text-decoration: underline; }
+
+.consulting-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--jet);
+  border-radius: 12px;
+  padding: 12px;
+  font-size: .875rem;
+}
+
+.consulting-profile img {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+  background: var(--onyx);
+}
+
+.consulting-profile .consulting-name {
+  color: var(--white-2);
+  font-weight: var(--fw-600);
+}
+
+.consulting-section {
+  margin-bottom: clamp(28px, 6vw, 52px);
+}
+
+.consulting-results {
+  display: grid;
+  gap: 10px;
+}
+
+.consulting-results li {
+  padding: 14px 16px;
+  border: 1px solid var(--jet);
+  border-radius: 10px;
+}
+
+.consulting-results h3 {
+  font-size: .95rem;
+  line-height: 1.4;
+}
+
+.consulting-results strong {
+  color: var(--orange-yellow-crayola);
+  font-size: 1.15em;
+}
+
+.consulting-results p { margin-top: 4px; }
+
+.consulting-page .service-list { gap: 12px; }
+
+.consulting-page .service-content-box { text-align: left; }
+
+.consulting-page .seo-faq summary { min-height: 24px; }
+
+.consulting-page .consulting-contact {
+  margin: 0;
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--onyx);
+}
+
+.consulting-page .consulting-contact p { margin: 0; }
+
+.consulting-page .consulting-contact .consulting-links { margin-top: 16px; }
+
+@media (min-width: 768px) {
+  .consulting-hero { grid-template-columns: minmax(0, 1fr) 235px; }
+  .consulting-results { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
